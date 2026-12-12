@@ -1,0 +1,36 @@
+{
+  "name": "securetest-d385",
+  "version": "1.0.0",
+  "description": "Mimo-style study app for WGU D385 Software Security and Testing, with text-to-speech",
+  "main": "main.js",
+  "author": {
+    "name": "Kristine Green",
+    "email": "kristinegreencodes@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/kristinegreencodes/softwaresecurityandtesting",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux AppImage deb"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.kristinegreen.securetest",
+    "productName": "SecureTest",
+    "artifactName": "SecureTest-D385-${version}.${ext}",
+    "files": ["main.js", "preload.js", "src/**", "build/icon.png"],
+    "directories": { "output": "dist" },
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "category": "Education",
+      "icon": "build/icon.png",
+      "synopsis": "Study WGU D385 Software Security and Testing"
+    },
+    "deb": {
+      "depends": ["espeak-ng", "libgtk-3-0", "libnotify4", "libnss3", "libxss1", "libxtst6", "xdg-utils", "libatspi2.0-0", "libuuid1", "libsecret-1-0"]
+    }
+  }
+}

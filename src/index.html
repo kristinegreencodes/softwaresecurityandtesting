@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SecureTest – D385</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">🛡️</span><div><b>SecureTest</b><small>D385 Software Security &amp; Testing</small></div></div>
+    <div class="stats">
+      <span class="pill" id="streak" title="Day streak">🔥 0</span>
+      <span class="pill" id="xp" title="Total XP">⚡ 0</span>
+      <span class="pill" id="hearts" title="Hearts">❤️ 5</span>
+      <button class="iconbtn" id="ttsToggle" title="Text-to-speech">🔊</button>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="learn" class="active">📚<span>Learn</span></button>
+    <button data-tab="practice">🎯<span>Practice</span></button>
+    <button data-tab="glossary">📖<span>Glossary</span></button>
+    <button data-tab="settings">⚙️<span>Settings</span></button>
+  </nav>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
