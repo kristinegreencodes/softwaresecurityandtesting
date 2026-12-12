@@ -25,7 +25,7 @@ chmod +x SecureTest-D385-1.0.0.AppImage
 ```
 For speech with the AppImage, install a voice engine if you don't have one: `sudo apt install espeak-ng`, or `sudo dnf install espeak-ng`.
 
-Download both from the [Releases](../../releases) page.
+To build fresh copies: **Actions → Build Linux app → Run workflow**, then download `SecureTest-linux` from the finished run. Pushing a `v*` tag also attaches them to a GitHub Release.
 
 ## Run from source
 ```bash
